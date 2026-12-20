@@ -1,0 +1,8 @@
+{
+  "name": "chapi-interpreter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal browser-based bidirectional speech interpreter PWA",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "openai": "^4.77.0" }
+}
